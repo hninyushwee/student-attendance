@@ -1,0 +1,16 @@
+"Student Name",1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,"Total Pesent","Total Late","Total Absent","Total Holiday"
+"Ko Ko",Present,Present,Present,Present,Present,Holiday,Holiday,,,,,,,,,,,,,,,,,,,,,,,,5,0,0,2
+"Kyaw Kyaw",Present,Present,Present,Present,Present,Present,Holiday,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,1
+"Mg Mg",Present,Present,Present,Present,Present,Present,Holiday,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,1
+"Zaw Zaw",Present,Present,Present,Present,Present,Present,,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,0
+"Ma Ma",Present,Present,Present,Present,Present,Present,,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,0
+"Mya Mya",Present,Present,Present,Present,Present,Present,Holiday,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,1
+"Mie Mie",Present,Present,Present,Present,Present,Present,,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,0
+"Su Su",Present,Present,Present,Present,Present,Present,,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,0
+"Zin Zin",Present,Present,Present,Present,Present,Present,,Absent,,,,,,,,,,,,,,,,,,,,,,,6,0,1,0
+"Phyu Phyu",Present,Present,Present,Present,Present,Present,,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,0
+"Aung Aung",Present,Present,Present,Present,Present,Present,,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,0
+Thiri,Present,Present,Present,Present,Present,Present,,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,0
+Nandar,Present,Present,Present,Present,Present,Present,Holiday,,,,,,,,,,,,,,,,,,,,,,,,6,0,0,1
+Theingi,Absent,Present,Present,Present,Present,Present,,,,,,,,,,,,,,,,,,,,,,,,,5,0,1,0
+Thuzar,Present,Present,Present,Absent,Present,Absent,Holiday,Absent,,,,,,,,,,,,,,,,,,,,,,,4,0,3,1
